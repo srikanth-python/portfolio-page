@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>css style page</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <style>
+            *{
+                margin:0px;
+                padding:0px;
+                box-sizing:border-box;
+            }
+            header{
+                background-color:rgb(34, 33, 33);
+                color:white;
+                padding:40px 40px;
+                display:flex;
+                justify-content:space-between;
+                align-items:center;
+
+
+            }
+            header>div{
+                display:flex;
+                gap:10px;
+                align-items:center;
+            }
+            .s1{
+                background-color:rgb(34, 33, 33);
+                color:white;
+                height:60vh;
+                padding:100px 40px;
+                display:flex;
+                
+                /* padding-bottom:40px; */
+                /* justify-content:space-between; */
+                
+                
+            }
+            .s1>div{
+                flex-basis:50%;
+                padding-bottom:20px;
+            }
+            button{
+                background-color:green;
+                color:white;
+                padding:10px;
+                border-radius: 10px;
+                
+                
+                
+
+
+                border:2px solid black;
+            
+            }
+            .s1>div>h3,.s1>div>h5,.s1>div>p{
+                padding-bottom:10px;
+
+            }
+            img{
+                width:100%;
+                
+            }
+            .s2{
+                background-color:rgb(52, 51, 51);
+                height:20vh;
+                color:white;
+                display:flex;
+                justify-content:center;
+                align-items:center;
+            }
+            .s2>div{
+                border:2px solid black;
+                background-color:green;
+                padding:10px;
+                border-radius:10px;
+            }
+            .s2>div:hover{
+                background-color:blueviolet;
+                transition:all 1s;
+                border:dashed;
+                /* transform:rotate(20deg); */
+            }
+            .s3{
+                background-color:rgb(34, 33, 33);
+                color:white;
+                padding:50px 100px;
+                text-align:center;
+              
+
+            }
+            .parent{
+                display:flex;
+                  height:40vh;
+                  gap:50px;
+                  
+                align-items:center;
+                /* border:2px solid green; */
+                
+            }
+            .card{
+                flex-basis:20%;
+            }
+            .card>div>i{
+                color:green;
+                margin:10px;
+
+
+            }
+            .card>h3{
+                margin:10px;
+            }
+            .s4{
+               background-color:rgb(34, 33, 33);
+                color:white;
+                padding:3px 80px;
+                text-align:center;
+               
+            }
+            .s4parent{
+                display:flex;
+                height:60vh;
+                align-items:center;
+                gap:20px;
+
+            }
+            .s4card{
+                flex-basis:33%;
+            }
+            img{
+                width:100%;
+                height:150px;
+
+                /* gap:10px; */
+            }
+            .s4card>p{
+                margin:10px;
+
+            }
+            .s4{
+                height:70vh;
+                padding:40px;
+                
+            }
+            table{
+                margin:40px;
+            }
+           td,th{
+            padding:10px;
+           }
+           .s6{
+             background-color:rgb(34, 33, 33);
+                color:white;
+                padding:3px 80px;
+
+           }
+           .s6parent{
+            display:flex;
+            height:40vh;
+            justify-content:space-between;
+           }
+           footer{
+             background-color:rgb(34, 33, 33);
+                color:white;
+                padding:3px 80px;
+                display:flex;
+                justify-content:space-between;
+                padding-bottom:20px;
+
+           }
+          
+                
+                
+
+
+           
+          
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="left">
+                <div style="border:2px solid green; padding:5px;">JD</div>
+                <h3>johndue</h3>
+                </div>
+                <div class="right">
+                <div style="color:blue;">About</div>
+                <div>Achievements</div>
+                <div>Euducation</div>
+                <div>Objects</div>
+                <div>contacts</div>
+            </div>
+           
+        </header>
+        <section class="s1">
+            <div class="left">
+            <h3>HI,i'm <span style="color:green;">john doe</span></h3>
+            <h5>i build simple and clean website</h5>
+            <p>i am a web development student who loves funning ideals into real,working web page</p>
+            <button>view project</button>
+            <button style="background-color:black;">Download</button>
+
+            </div>
+            <div class="right">
+                <!-- <image src="https://www.redeweb.com/wp-content/uploads/2021/03/software-1.jpg" alt=""></image> -->
+                <img src="https://www.redeweb.com/wp-content/uploads/2021/03/software-1.jpg" alt="">
+                <!-- <img src="" alt="">" alt=""> -->
+            </div>
+
+        </section>
+        <section class="s2">
+            <div>Full stack dev</div>
+        </section>
+        <section class="s3">
+            <h2>What I do</h2>
+            <div class="parent">
+                <div class="card">
+                    <div><i class="fa-regular fa-envelope"></i></div>
+                    <h3>Web Design</h3>
+                    <p>Design clean and attractive website that provide great user experience</p>
+                </div>
+                <div class="card">
+                      <div><i class="fa-regular fa-envelope"></i></div>
+                    <h3>Web Design</h3>
+                    <p>Design clean and attractive website that provide great user experience</p>
+                </div>
+                <div class="card">
+                      <div><i class="fa-regular fa-envelope"></i></div>
+                    <h3>Web Design</h3>
+                    <p>Design clean and attractive website that provide great user experience</p>
+                </div>
+                <div class="card">  <div><i class="fa-regular fa-envelope"></i></div>
+                    <h3>Web Design</h3>
+                    <p>Design clean and attractive website that provide great user experience</p></div>
+                <div class="card">  <div><i class="fa-regular fa-envelope"></i></div>
+                    <h3>Web Design</h3>
+                    <p>Design clean and attractive website that provide great user experience</p></div>
+                
+                
+            </div>
+        </section>
+        <section class="s4">
+            <h2>My projects</h2>
+            <div class="s4parent">
+                <div class="s4card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWatCKn_KXgGd64sq-ouchJbCjkwRX2I4kbQ&s" alt="">
+                    <h3>portfolio website</h3>
+                    <p>A personal portfolio website build using HTML to showcase my skills and projects</p>
+                    <button>view project</button>
+                </div>
+                <div class="s4card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThO-2ngbHY_Zy9IzCBaE83g4F6mFgjaxf4vg&s" alt="">
+                    <h3>student registeration form</h3>
+                    <p>A simple registeration form created using HTML form elements</p>
+                    <button>view project</button>
+                </div>
+                <div class="s4card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRtdLJnN9W-ZHMp41vO5k7pvO-hgOp0Ss1oQ&s" alt="">
+                    <h3>simple code</h3>
+                    <p>A basic simple code build using HTML.CSS and javascript</p>
+                    <button>view project</button>
+                </div>
+            </div>
+
+
+        </section>
+        <section class="s4">
+            <h2>Education</h2>
+     
+        <table border="1" cellpadding="600px" width="100%">
+            <tr style="background-color:green;">
+                <th>content</th>
+                <th>content</th>
+                <th>content</th>
+                <th>content</th>
+            </tr>
+            <tr>
+                <td>content</td>
+                <td>content</td>
+                <td>content</td>
+                <td>content</td>
+            </tr>
+            <tr>
+                <td>content</td>
+                <td>content</td>
+                <td>content</td>
+                <td>content</td>
+            </tr>
+        </table>
+
+
+        </section>
+        <section class=" s6">
+            <div class="s6parent">
+                <div class="s6card">
+                    <h3>Achievements</h3>
+                    
+                    <ul >
+                    <li> Complete HTMLand CSS fundamental coures</li>
+                        <li>build mutiple small projects</li>
+                        <li>consistently learning and improve every day</li>
+                        <li>practise problem solving and logical thinging</li>
+                    </ul>
+                </div>
+                <div class="s6card">
+                    <h3>Contact</h3>
+                    <ul >
+                      <li>Email:kondasrikanth2006gmail.com</li>
+                       <li>phone:8106541006</li>
+                       <li>website:www.srikanth.com</li>
+                       <li>location:new york,usa</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <div>@2024 john doe,All rights reverse</div>
+            <div>
+                <i class="fa-brands fa-github"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+        </footer>
+
+    </body>
+</html>
